@@ -68,7 +68,7 @@ Get your tunnel token from the [Cloudflare Zero Trust dashboard](https://one.das
 
 | Property    | Value                  |
 |-------------|------------------------|
-| cloudflared | `2026.12.0`             |
+| cloudflared | `2026.12.1`             |
 | Base        | `alpine:3.25`          |
 | Platform    | `linux/arm64`, `linux/arm/v7` |
 | Contents    | cloudflared binary (UPX compressed) + CA certificates |
